@@ -38,7 +38,7 @@
 [Drehen oder Kippen eines Objekts in PowerPoint](https://support.microsoft.com/en-us/office/rotate-or-flip-an-object-in-powerpoint-41bc6777-3b46-4984-bc5b-615ea7786ab1)\
 [Festlegen der Textrichtung und -position in einer Form oder einem Textfeld in PowerPoint](https://support.microsoft.com/en-us/office/set-text-direction-and-position-in-a-shape-or-text-box-in-powerpoint-64d887b8-91b2-4293-8104-9d4a92a10fc8)\
 [Animieren von Text oder Objekten](https://support.microsoft.com/en-us/office/animate-text-or-objects-305a1c94-83b1-4778-8df5-fcf7a9b7b7c6)\
-# ÃœbergÃ¤nge und Medien
+# Übergänge und Medien
 [Hinzufügen, Ändern oder Entfernen von Übergängen zwischen Folien](https://support.microsoft.com/en-us/office/add-change-or-remove-transitions-between-slides-3f8244bf-f893-4efd-a7eb-3a4845c9c971)\
 [Verwenden des Übergangs "Morphen" in PowerPoint](https://support.microsoft.com/en-us/office/use-the-morph-transition-in-powerpoint-8dd1c7b2-b935-44f5-a74c-741d8d9244ea)\
 [Einfügen eines Videos aus YouTube oder von einer anderen Website](https://support.microsoft.com/en-us/office/insert-a-video-from-youtube-or-another-site-8340ec69-4cee-4fe1-ab96-4849154bc6db)\
@@ -53,7 +53,7 @@
 [Speichern von PowerPoint-Präsentationen als PDF-Datei](https://support.microsoft.com/en-us/office/save-powerpoint-presentations-as-pdf-files-9b5c786b-9c6e-4fe6-81f6-9372f77c47c8)\
 # Design und Layout
 [Ändern der Seitenausrichtung in PowerPoint zwischen Querformat und Hochformat](https://support.microsoft.com/en-us/office/change-the-page-orientation-in-powerpoint-between-landscape-and-portrait-9e64b176-7d80-4390-84d2-f61247209780)\
-# PrÃ¤sentieren
+# Präsentieren
 [Starten der Präsentation und Anzeigen der Notizen in der Referentenansicht](https://support.microsoft.com/en-us/office/start-the-presentation-and-see-your-notes-in-presenter-view-4de90e28-487e-435c-9401-eb49a3801257)\
 [Hinzufügen von Sprechernotizen zu Folien](https://support.microsoft.com/en-us/office/add-speaker-notes-to-your-slides-26985155-35f5-45ba-812b-e1bd3c48928e)\
 [Testen der Wiedergabe und Festlegen der Anzeigedauer einer Präsentation](https://support.microsoft.com/en-us/office/rehearse-and-time-the-delivery-of-a-presentation-8424270a-d865-4aed-a321-1d2dd656381a)\
