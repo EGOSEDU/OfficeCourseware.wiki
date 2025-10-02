@@ -1,3 +1,4 @@
+![Excel](/excel.svg)
 # Excel
 ## Grundlagen
 [Deutsch](/EGOSEDU/OfficeLinks/wiki/Excel-GL-DE)
