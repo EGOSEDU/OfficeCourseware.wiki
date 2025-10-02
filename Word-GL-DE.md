@@ -1,4 +1,4 @@
-# word-links-de-de
+# Word Grundlagen - Deutsch
 # Getting started
 [Erstellen eines Dokuments in Word](https://support.microsoft.com/en-us/office/create-a-document-in-word-aafc163a-3a06-45a9-b451-cb7250dcbaa1)\
 [Speichern Ihres Dokuments auf OneDrive in Word](https://support.microsoft.com/en-us/office/save-your-document-to-onedrive-in-word-d7c23ed3-a80a-4ff4-ade5-91211a7614f3)\
