@@ -50,7 +50,7 @@
 [MIN-Funktion](https://support.microsoft.com/de-de/office/min-function-61635d12-920f-4ce2-a70f-96f202dcc152)\
 [ANZAHL-Funktion](https://support.microsoft.com/de-de/office/count-function-a59cd7fc-b623-4d93-87a4-d23bf411294c)\
 [Excel-Funktionen (alphabetisch)](https://support.microsoft.com/de-de/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188)\
-[Excel-Funktionen (nach Kategorie)](https://support.microsoft.com/de-de/office/excel-functions-by-category-5f91f4e9-7b42-46d2-9bd1-63f26a86c0eb)\
+[Excel-Funktionen (nach Kategorie)](https://support.microsoft.com/de-de/office/excel-functions-by-category-5f91f4e9-7b42-46d2-9bd1-63f26a86c0eb)
 ## Logical
 [WENN-Funktion](https://support.microsoft.com/de-de/office/if-function-69aed7c9-4e8a-4755-a9bc-aa8bbff73be2)\
 [WENN-Funktion – Geschachtelte Formeln und das Vermeiden von Fallgruben](https://support.microsoft.com/de-de/office/if-function-nested-formulas-and-avoiding-pitfalls-0b22ff44-f149-44ba-aeb5-4ef99da241c8)\
