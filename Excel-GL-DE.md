@@ -2,8 +2,9 @@
 <br/>
 <br/>
 
+<img align="right" src="/EGOSEDU/OfficeCourseware/blob/main/excel.svg" width="40">
 # Excel Grundlagen - Deutsch
-<img align="right" src="/EGOSEDU/OfficeCourseware/blob/main/excel.svg" width="150">
+
 
 ## Getting Started
 [Was ist Excel?](https://support.microsoft.com/de-de/office/what-is-excel-94b00f50-5896-479c-b0c5-ff74603b35a3)\
