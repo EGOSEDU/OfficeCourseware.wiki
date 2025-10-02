@@ -6,7 +6,7 @@
 <img align="right" src="/EGOSEDU/OfficeCourseware/blob/main/excel.svg" width="40">
 
 ## Getting Started
-[Was ist Excel?](https://support.microsoft.com/de-de/office/what-is-excel-94b00f50-5896-479c-b0c5-ff74603b35a3)\
+[Was ist Excel?](https://support.microsoft.com/de-de/office/what-is-excel-94b00f50-5896-479c-b0c5-ff74603b35a3){:target="_blank"} \
 [Verwenden von Excel als Rechner](https://support.microsoft.com/de-de/office/use-excel-as-your-calculator-a1abc057-ed11-443a-a635-68216555ad0a)\
 [Hinzufügen eines Wasserzeichens in Excel](https://support.microsoft.com/de-de/office/add-a-watermark-in-excel-a372182a-d733-484e-825c-18ddf3edf009)\
 [Zusammenführen und Aufheben der Verbindung von Zellen in Excel](https://support.microsoft.com/de-de/office/merge-and-unmerge-cells-in-excel-5cbd15d5-9375-4540-907f-c673a93fcedf)\
