@@ -1,6 +1,7 @@
 # Office Nachschlagewerk
 ## Excel
-![alt](/EGOSEDU/OfficeCourseware/blob/main/excel.svg)
+
+<img src="/EGOSEDU/OfficeCourseware/blob/main/excel.svg">
 ### Grundlagen
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Excel-GL-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Excel-GL-IT)
