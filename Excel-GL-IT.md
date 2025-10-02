@@ -67,6 +67,8 @@
 [NON (funzione NON)](https://support.microsoft.com/it-it/office/not-function-9cfc6011-a054-40c7-a140-cd4ba2d87d77)\
 [Funzioni logiche (riferimento)](https://support.microsoft.com/it-it/office/logical-functions-reference-e093c192-278b-43f6-8c3a-b6ce299931f5)\
 ## Cercare
+La funzione **CERCA.VERT** in Excel (in inglese: VLOOKUP) è utilizzata per cercare un valore in una colonna e restituire un valore corrispondente da un'altra colonna nella stessa riga. È molto utile per lavorare con tabelle e database.
+
 [Funzione CERCA.VERT](https://support.microsoft.com/it-it/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1)\
 [Funzione CERCA.ORIZZ](https://support.microsoft.com/it-it/office/hlookup-function-a3034eec-b719-4ba3-bb65-e1ad662ed95f)\
 [SCEGLI (funzione SCEGLI)](https://support.microsoft.com/it-it/office/choose-function-fc5c184f-cb62-4ec7-a46e-38653b98f5bc)\
