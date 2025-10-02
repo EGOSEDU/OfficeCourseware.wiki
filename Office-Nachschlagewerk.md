@@ -1,29 +1,36 @@
 # Excel
 ## Grundlagen
-[Deutsch](/EGOSEDU/OfficeLinks/wiki/Excel-Links-GL-Deutsch)
-[Italiano](/EGOSEDU/OfficeLinks/wiki/Excel-Links-GL-Italiano)
-[English](/EGOSEDU/OfficeLinks/wiki/Excel-Links-GL-English)
+[Deutsch](/EGOSEDU/OfficeLinks/wiki/Excel-GL-DE)
+[Italiano](/EGOSEDU/OfficeLinks/wiki/Excel-GL-IT)
+[English](/EGOSEDU/OfficeLinks/wiki/Excel-GL-EN)
 ## Vertiefung
-[Deutsch](/EGOSEDU/OfficeLinks/wiki/Excel-Links-VT-Deutsch)
-[Italiano](/EGOSEDU/OfficeLinks/wiki/Excel-Links-VT-Italiano)
-[English](/EGOSEDU/OfficeLinks/wiki/Excel-Links-VT-Deutsch)
-
+[Deutsch](/EGOSEDU/OfficeLinks/wiki/Excel-VT-DE)
+[Italiano](/EGOSEDU/OfficeLinks/wiki/Excel-VT-IT)
+[English](/EGOSEDU/OfficeLinks/wiki/Excel-VT-EN)
 # Word
 ## Grundlagen
-[Deutsch](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
-[Italiano](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
-[English](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
+[Deutsch](/EGOSEDU/OfficeLinks/wiki/Word-GL-DE)
+[Italiano](/EGOSEDU/OfficeLinks/wiki/Word-GL-IT)
+[English](/EGOSEDU/OfficeLinks/wiki/Word-GL-EN)
 ## Vertiefung
-[Deutsch](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
-[Italiano](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
-[English](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
-
+[Deutsch](/EGOSEDU/OfficeLinks/wiki/Word-VT-DE)
+[Italiano](/EGOSEDU/OfficeLinks/wiki/Word-VT-IT)
+[English](/EGOSEDU/OfficeLinks/wiki/Word-VT-EN)
+# Outlook
+## Grundlagen
+[Deutsch](/EGOSEDU/OfficeLinks/wiki/Outlook-GL-DE)
+[Italiano](/EGOSEDU/OfficeLinks/wiki/Outlook-GL-IT)
+[English](/EGOSEDU/OfficeLinks/wiki/Outlook-GL-EN)
+## Vertiefung
+[Deutsch](/EGOSEDU/OfficeLinks/wiki/Outlook-VT-DE)
+[Italiano](/EGOSEDU/OfficeLinks/wiki/Outlook-VT-IT)
+[English](/EGOSEDU/OfficeLinks/wiki/Outlook-VT-EN)
 # PowerPoint
 ## Grundlagen
-[Deutsch](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
-[Italiano](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
-[English](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
+[Deutsch](/EGOSEDU/OfficeLinks/wiki/PowerPoint-GL-DE)
+[Italiano](/EGOSEDU/OfficeLinks/wiki/PowerPoint-GL-IT)
+[English](/EGOSEDU/OfficeLinks/wiki/PowerPoint-GL-EN)
 ## Vertiefung
-[Deutsch](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
-[Italiano](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
-[English](/MarioFuchs/OfficeLinks/wiki/Excel-Links-(Deutsch))
+[Deutsch](/EGOSEDU/OfficeLinks/wiki/PowerPoint-VT-DE)
+[Italiano](/EGOSEDU/OfficeLinks/wiki/PowerPoint-VT-IT)
+[English](/EGOSEDU/OfficeLinks/wiki/PowerPoint-VT-EN)
