@@ -2,11 +2,11 @@
 ## Excel
 <img src="/EGOSEDU/OfficeCourseware/blob/main/excel.svg" width="200">
 
-### Grundlagen
+### Grundlagen, Introduzione, Basics
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Excel-GL-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Excel-GL-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Excel-GL-EN)
-### Vertiefung
+### Vertiefung, Avanzato, Advanced
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Excel-VT-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Excel-VT-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Excel-VT-EN)
