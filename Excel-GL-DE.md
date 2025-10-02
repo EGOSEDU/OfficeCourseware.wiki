@@ -1,5 +1,7 @@
 <img align="right" src="/EGOSEDU/OfficeCourseware/blob/main/egos.svg" width="150">
 
+***
+
 
 
 # Excel Grundlagen - Deutsch
