@@ -11,6 +11,8 @@
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Excel-VT-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Excel-VT-EN)
 ## Word
+<img src="/EGOSEDU/OfficeCourseware/blob/main/word.svg" width="200">
+
 ### Grundlagen
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Word-GL-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Word-GL-IT)
@@ -20,6 +22,8 @@
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Word-VT-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Word-VT-EN)
 ## Outlook
+<img src="/EGOSEDU/OfficeCourseware/blob/main/outlook.svg" width="200">
+
 ### Grundlagen
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Outlook-GL-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Outlook-GL-IT)
@@ -29,6 +33,8 @@
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Outlook-VT-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Outlook-VT-EN)
 ## PowerPoint
+<img src="/EGOSEDU/OfficeCourseware/blob/main/powerpoint.svg" width="200">
+
 ### Grundlagen
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/PowerPoint-GL-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/PowerPoint-GL-IT)
