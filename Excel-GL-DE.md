@@ -103,7 +103,7 @@
 [SUCHEN-Funktion](https://support.microsoft.com/de-de/office/search-function-9ab04538-0e55-4719-a72e-b6f54513b495)\
 [Zählen von Zeichen in Zellen in Excel](https://support.microsoft.com/de-de/office/count-characters-in-cells-in-excel-1be151d7-5b8f-4186-87b9-7b0318583163)\
 [Kombinieren von Text und Zahlen](https://support.microsoft.com/de-de/office/combine-text-and-numbers-a32c8e0e-90a2-435b-8635-5dd2209044ad)\
-[Textfunktionen (Referenz)](https://support.microsoft.com/de-de/office/text-functions-reference-cccd86ad-547d-4ea9-a065-7bb697c2a56e)\
+[Textfunktionen (Referenz)](https://support.microsoft.com/de-de/office/text-functions-reference-cccd86ad-547d-4ea9-a065-7bb697c2a56e)
 ## Statistik
 [MEDIAN-Funktion](https://support.microsoft.com/de-de/office/median-function-d0916313-4753-414c-8537-ce85bdd967d2)\
 [RANG (Funktion)](https://support.microsoft.com/de-de/office/rank-function-6a2fc49d-1831-4a03-9d8c-c279cf99f723)\
@@ -158,4 +158,4 @@
 [Aufteilen von Daten in mehrere Spalten](https://support.microsoft.com/de-de/office/split-data-into-multiple-columns-0dec75cd-4e83-4b39-81a5-9f604be95da0)
 ## Tipps und Tricks
 [Wo befinden sich meine Blattregister?](https://support.microsoft.com/de-de/office/where-are-my-worksheet-tabs-42623d50-2f9b-4583-ad9c-f1b381185e48)\
-[Korrekturen oder Problemumgehungen für aktuelle Probleme in Excel für Windows](https://support.microsoft.com/de-de/office/fixes-or-workarounds-for-recent-issues-in-excel-for-windows-49d932ce-0240-49cf-94df-1587d9d97093)\
+[Korrekturen oder Problemumgehungen für aktuelle Probleme in Excel für Windows](https://support.microsoft.com/de-de/office/fixes-or-workarounds-for-recent-issues-in-excel-for-windows-49d932ce-0240-49cf-94df-1587d9d97093)
