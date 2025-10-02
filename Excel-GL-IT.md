@@ -17,7 +17,7 @@
 [Passaggi per la creazione di un grafico](https://support.microsoft.com/it-it/office/create-a-chart-from-start-to-finish-0baf399e-dd61-4e18-8a73-b3fd5d5680c2)\
 [Formati numerici disponibili in Excel](https://support.microsoft.com/it-it/office/available-number-formats-in-excel-0afe8f52-97db-41f1-b972-4b46e9f1e8d2)\
 [Visualizzare o nascondere il valore zero](https://support.microsoft.com/it-it/office/display-or-hide-zero-values-3ec7a433-46b8-4516-8085-a00e9e476b03)\
-## Zusammenarbeiten
+## Collaborare
 [Condividere una cartella di lavoro di Excel con altri utenti](https://support.microsoft.com/it-it/office/share-your-excel-workbook-with-others-8d8a52bb-03c3-4933-ab6c-330aabf1e589)\
 [Collaborare alle cartelle di lavoro di Excel collaborare con la creazione condivisa](https://support.microsoft.com/it-it/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104)\
 [Proteggere un file di Excel](https://support.microsoft.com/it-it/office/protect-an-excel-file-7359d4ae-7213-4ac2-b058-f75e9311b599)\
@@ -25,7 +25,7 @@
 [Proteggere un foglio di lavoro](https://support.microsoft.com/it-it/office/protect-a-worksheet-3179efdb-1285-4d49-a9c3-f4ca36276de6)\
 [Proteggere un documento con una password](https://support.microsoft.com/it-it/office/protect-a-document-with-a-password-05084cc3-300d-4c1a-8416-38d3e37d6826)\
 [Stampare un foglio di lavoro o una cartella di lavoro](https://support.microsoft.com/it-it/office/print-a-worksheet-or-workbook-f4ad7962-b1d5-4eb9-a24f-0907f36c4b94)\
-## Formeln
+## Formule
 [Calcolare la differenza tra due date](https://support.microsoft.com/it-it/office/calculate-the-difference-between-two-dates-8235e7c9-b430-44ca-9425-46100a162f38)\
 [Formule e funzioni](https://support.microsoft.com/it-it/office/formulas-and-functions-294d9486-b332-48ed-b489-abe7d0f9eda9)\
 [Panoramica delle formule in Excel](https://support.microsoft.com/it-it/office/overview-of-formulas-in-excel-ecfdc708-9162-49e8-b993-c311f47ca173)\
@@ -43,7 +43,7 @@
 [Sottrarre numeri in Excel](https://support.microsoft.com/it-it/office/subtract-numbers-in-excel-938b7912-5699-4609-969b-38b23ca00d54)\
 [Formule in forma di matrice: indicazioni ed esempi](https://support.microsoft.com/it-it/office/guidelines-and-examples-of-array-formulas-7d94a64e-3ff3-4686-9372-ecfd5caa57c7)\
 [Scrivere un'equazione o una formula](https://support.microsoft.com/it-it/office/write-an-equation-or-formula-1d01cabc-ceb1-458d-bc70-7f9737722702)\
-## Funktionen
+## Funzione
 [SOMMA (funzione SOMMA)](https://support.microsoft.com/it-it/office/sum-function-043e1c7d-7726-4e80-8f32-07b23e057f89)\
 [MEDIA (funzione MEDIA)](https://support.microsoft.com/it-it/office/average-function-047bac88-d466-426c-a32b-8f33eb960cf6)\
 [Funzione MAX](https://support.microsoft.com/it-it/office/max-function-e0012414-9ac8-4b34-9a47-73e662c08098)\
@@ -51,7 +51,7 @@
 [Funzione CONTA.NUMERI](https://support.microsoft.com/it-it/office/count-function-a59cd7fc-b623-4d93-87a4-d23bf411294c)\
 [Funzioni di Excel (in ordine alfabetico)](https://support.microsoft.com/it-it/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188)\
 [Funzioni di Excel (in base alla categoria)](https://support.microsoft.com/it-it/office/excel-functions-by-category-5f91f4e9-7b42-46d2-9bd1-63f26a86c0eb)\
-## Logical
+## Logico
 [Funzione SE](https://support.microsoft.com/it-it/office/if-function-69aed7c9-4e8a-4755-a9bc-aa8bbff73be2)\
 [Funzione SE: usare formule annidate ed evitare problemi](https://support.microsoft.com/it-it/office/if-function-nested-formulas-and-avoiding-pitfalls-0b22ff44-f149-44ba-aeb5-4ef99da241c8)\
 [Funzione PIÙ.SE](https://support.microsoft.com/it-it/office/ifs-function-36329a26-37b2-467c-972b-4a39bd951d45)\
@@ -66,7 +66,7 @@
 [O (funzione O)](https://support.microsoft.com/it-it/office/or-function-7d17ad14-8700-4281-b308-00b131e22af0)\
 [NON (funzione NON)](https://support.microsoft.com/it-it/office/not-function-9cfc6011-a054-40c7-a140-cd4ba2d87d77)\
 [Funzioni logiche (riferimento)](https://support.microsoft.com/it-it/office/logical-functions-reference-e093c192-278b-43f6-8c3a-b6ce299931f5)\
-## Lookup
+## Cercare
 [Funzione CERCA.VERT](https://support.microsoft.com/it-it/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1)\
 [Funzione CERCA.ORIZZ](https://support.microsoft.com/it-it/office/hlookup-function-a3034eec-b719-4ba3-bb65-e1ad662ed95f)\
 [SCEGLI (funzione SCEGLI)](https://support.microsoft.com/it-it/office/choose-function-fc5c184f-cb62-4ec7-a46e-38653b98f5bc)\
@@ -77,7 +77,7 @@
 [MATR.TRASPOSTA (funzione MATR.TRASPOSTA)](https://support.microsoft.com/it-it/office/transpose-function-ed039415-ed8a-4a81-93e9-4b6dfac76027)\
 [Funzioni di ricerca e di riferimento (riferimento)](https://support.microsoft.com/it-it/office/lookup-and-reference-functions-reference-8aa21a3a-b56a-4055-8257-3ec89df2b23e)\
 [CERCA.X (funzione CERCA.X)](https://support.microsoft.com/it-it/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929)\
-## Datum und Uhrzeit
+## Data e ora
 [OGGI (funzione OGGI)](https://support.microsoft.com/it-it/office/today-function-5eb3078d-a82c-4736-8930-2f51a028fdd9)\
 [DATA (funzione DATA)](https://support.microsoft.com/it-it/office/date-function-e36c0c8c-4104-49da-ab83-82328b832349)\
 [Formattare una data nel modo desiderato in Excel](https://support.microsoft.com/it-it/office/format-a-date-the-way-you-want-in-excel-8e10019e-d5d8-47a1-ba95-db95123d273e)\
@@ -92,7 +92,7 @@
 [Calcolare la differenza tra due volte in Excel](https://support.microsoft.com/it-it/office/calculate-the-difference-between-two-times-in-excel-e1c78778-749b-49a3-b13e-737715505ff6)\
 [Convertire gli orari](https://support.microsoft.com/it-it/office/convert-times-614932f8-bf0d-4993-8e54-4612cd57334f)\
 [Funzioni di data e ora (riferimento)](https://support.microsoft.com/it-it/office/date-and-time-functions-reference-fd1b5961-c1ae-4677-be58-074152f97b81)\
-## Textfunktionen
+## Testo
 [TESTO (funzione TESTO)](https://support.microsoft.com/it-it/office/text-function-20d5ac4d-7b94-49fd-bb38-93d29371225c)\
 [Funzione SINISTRA](https://support.microsoft.com/it-it/office/left-function-9203d2d2-7960-479b-84c6-1ea52b99640c)\
 [Funzione DESTRA](https://support.microsoft.com/it-it/office/right-function-240267ee-9afa-4639-a02b-f19e1786cf2f)\
@@ -104,7 +104,7 @@
 [Contare i caratteri nelle celle in Excel](https://support.microsoft.com/it-it/office/count-characters-in-cells-in-excel-1be151d7-5b8f-4186-87b9-7b0318583163)\
 [Combinare testo e numeri](https://support.microsoft.com/it-it/office/combine-text-and-numbers-a32c8e0e-90a2-435b-8635-5dd2209044ad)\
 [Funzioni di testo (riferimento)](https://support.microsoft.com/it-it/office/text-functions-reference-cccd86ad-547d-4ea9-a065-7bb697c2a56e)\
-## Statistik
+## Statistiche
 [Funzione MEDIANA](https://support.microsoft.com/it-it/office/median-function-d0916313-4753-414c-8537-ce85bdd967d2)\
 [RANGO (funzione RANGO)](https://support.microsoft.com/it-it/office/rank-function-6a2fc49d-1831-4a03-9d8c-c279cf99f723)\
 [GRANDE (funzione GRANDE)](https://support.microsoft.com/it-it/office/large-function-3af0af19-1190-42bb-bb8b-01672ec00a64)\
@@ -114,7 +114,7 @@
 [TENDENZA (funzione TENDENZA)](https://support.microsoft.com/it-it/office/trend-function-e2f135f0-8827-4096-9873-9a7cf7b51ef1)\
 [CRESCITA (funzione CRESCITA)](https://support.microsoft.com/it-it/office/growth-function-541a91dc-3d5e-437d-b156-21324e68b80d)\
 [Funzioni statistiche (riferimento)](https://support.microsoft.com/it-it/office/statistical-functions-reference-624dac86-a375-4435-bc25-76d659719ffd)\
-## Mathematische Funktionen
+## Funzioni matematiche
 [Arrotondare un numero alle posizioni decimali desiderate in Excel](https://support.microsoft.com/it-it/office/round-a-number-to-the-decimal-places-i-want-in-excel-49b936f9-6904-425d-aa98-02ffb7f9a17b)\
 [Funzione RESTO](https://support.microsoft.com/it-it/office/mod-function-9b6cd169-b6ee-406a-a97b-edf2a9dc24f3)\
 [Funzione CASUALE](https://support.microsoft.com/it-it/office/rand-function-4cbfa695-8869-4788-8d90-021ea9f5be73)\
@@ -124,7 +124,7 @@
 [ARROTONDA (funzione ARROTONDA)](https://support.microsoft.com/it-it/office/round-function-c018c5d8-40fb-4053-90b1-b3e7f61a213c)\
 [Arrotondare un numero](https://support.microsoft.com/it-it/office/round-a-number-f82b440b-689d-4221-b21e-38da99d33435)\
 [Funzioni matematiche e trigonometriche (riferimento)](https://support.microsoft.com/it-it/office/math-and-trigonometry-functions-reference-ee158fd6-33be-42c9-9ae5-d635c3ae8c16)\
-## Fehler
+## Errore
 [Come evitare errori nelle formule in Excel](https://support.microsoft.com/it-it/office/how-to-avoid-broken-formulas-in-excel-8309381d-33e8-42f6-b889-84ef6df1d586)\
 [Come correggere un errore #VALORE!](https://support.microsoft.com/it-it/office/how-to-correct-a-value-error-15e1b616-fbf2-4147-9c0b-0a11a20e409e)\
 [Come correggere un #NUM! #NOME?](https://support.microsoft.com/it-it/office/how-to-correct-a-num-error-f5193bfc-4400-43f4-88c4-8e1dcca0428b)\
@@ -134,7 +134,7 @@
 [Come correggere un errore di tipo #####](https://support.microsoft.com/it-it/office/how-to-correct-a-error-bf801d0a-2a6e-44bd-a70e-0f780ae8f11e)\
 [Nascondere i valori di errore e gli indicatori di errore nelle celle](https://support.microsoft.com/it-it/office/hide-error-values-and-error-indicators-in-cells-d171b96e-8fb4-4863-a1ba-b64557474439)\
 [Contare valori univoci tra duplicati](https://support.microsoft.com/it-it/office/count-unique-values-among-duplicates-8d9a69b3-b867-490e-82e0-a929fbc1e273)\
-## Arbeiten mit Daten
+## Lavorare con i dati
 [Creare una tabella pivot per analizzare i dati di un foglio di lavoro](https://support.microsoft.com/it-it/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576)\
 [Filtrare i dati in un intervallo o in una tabella in Excel](https://support.microsoft.com/it-it/office/filter-data-in-a-range-or-table-in-excel-01832226-31b5-4568-8806-38c37dcc180e)\
 [Usare i filtri dei dati per filtrare i dati](https://support.microsoft.com/it-it/office/use-slicers-to-filter-data-249f966b-a9d5-4b0f-b31a-12651785d29d)\
@@ -146,7 +146,7 @@
 [Creare formule di Power Query in Excel](https://support.microsoft.com/it-it/office/create-power-query-formulas-in-excel-6bc50988-022b-4799-a709-f8aafdee2b2f)\
 [Trovare o sostituire testo e numeri in un foglio di lavoro](https://support.microsoft.com/it-it/office/find-or-replace-text-and-numbers-on-a-worksheet-0e304ca5-ecef-4808-b90f-fdb42f892e90)\
 [Applicare la convalida dei dati alle celle](https://support.microsoft.com/it-it/office/apply-data-validation-to-cells-29fecbcc-d1b9-42c1-9d76-eff3ce5f7249)\
-## Daten visualisieren
+## Visualizza i dati
 [Bloccare o sbloccare aree specifiche di un foglio di lavoro protetto](https://support.microsoft.com/it-it/office/lock-or-unlock-specific-areas-of-a-protected-worksheet-75481b72-db8a-4267-8c43-042a5f2cd93a)\
 [Raggruppare o separare dati in una tabella pivot](https://support.microsoft.com/it-it/office/group-or-ungroup-data-in-a-pivottable-c9d1ddd0-6580-47d1-82bc-c84a5a340725)\
 [Creare un grafico pivot](https://support.microsoft.com/it-it/office/create-a-pivotchart-c1b1e057-6990-4c38-b52b-8255538e7b1c)\
@@ -156,6 +156,6 @@
 [Bloccare i riquadri per bloccare righe e colonne](https://support.microsoft.com/it-it/office/freeze-panes-to-lock-rows-and-columns-dab2ffc9-020d-4026-8121-67dd25f2508f)\
 [Guida introduttiva: ordinare dati in un foglio di lavoro di Excel](https://support.microsoft.com/it-it/office/quick-start-sort-data-in-an-excel-worksheet-60153f94-d782-47e2-96a8-15cbb7712539)\
 [Dividere i dati in più colonne](https://support.microsoft.com/it-it/office/split-data-into-multiple-columns-0dec75cd-4e83-4b39-81a5-9f604be95da0)\
-## Tipps und Tricks
+## Suggerimenti e trucchi
 [Le schede dei fogli di lavoro non sono visibili](https://support.microsoft.com/it-it/office/where-are-my-worksheet-tabs-42623d50-2f9b-4583-ad9c-f1b381185e48)\
 [Aggiornamenti e soluzioni alternative per recenti problemi di Excel per Windows](https://support.microsoft.com/it-it/office/fixes-or-workarounds-for-recent-issues-in-excel-for-windows-49d932ce-0240-49cf-94df-1587d9d97093)\
