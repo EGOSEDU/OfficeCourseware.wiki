@@ -1,4 +1,3 @@
-![Excel](/EGOSEDU/OfficeCourseware/blob/9799fdedb58542a244ea00992ba2a177b3587d5c/excel.svg)
 # Excel
 ## Grundlagen
 [Deutsch](/EGOSEDU/OfficeLinks/wiki/Excel-GL-DE)
