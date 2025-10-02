@@ -38,7 +38,7 @@
 [Ruotare o capovolgere un oggetto in PowerPoint](https://support.microsoft.com/en-us/office/rotate-or-flip-an-object-in-powerpoint-41bc6777-3b46-4984-bc5b-615ea7786ab1)\
 [Impostare l'orientamento e la posizione del testo in una forma o una casella di testo in PowerPoint](https://support.microsoft.com/en-us/office/set-text-direction-and-position-in-a-shape-or-text-box-in-powerpoint-64d887b8-91b2-4293-8104-9d4a92a10fc8)\
 [Animare testo o oggetti](https://support.microsoft.com/en-us/office/animate-text-or-objects-305a1c94-83b1-4778-8df5-fcf7a9b7b7c6)\
-# ÃœbergÃ¤nge und Medien
+# Übergänge und Medien
 [Aggiungere transizioni tra le diapositive](https://support.microsoft.com/en-us/office/add-change-or-remove-transitions-between-slides-3f8244bf-f893-4efd-a7eb-3a4845c9c971)\
 [Usare la transizione Morphing in PowerPoint](https://support.microsoft.com/en-us/office/use-the-morph-transition-in-powerpoint-8dd1c7b2-b935-44f5-a74c-741d8d9244ea)\
 [Inserire un video da YouTube o da un altro sito](https://support.microsoft.com/en-us/office/insert-a-video-from-youtube-or-another-site-8340ec69-4cee-4fe1-ab96-4849154bc6db)\
