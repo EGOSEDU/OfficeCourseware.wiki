@@ -73,6 +73,7 @@
 [NICHT-Funktion](https://support.microsoft.com/de-de/office/not-function-9cfc6011-a054-40c7-a140-cd4ba2d87d77)\
 [Logische Funktionen (Referenz)](https://support.microsoft.com/de-de/office/logical-functions-reference-e093c192-278b-43f6-8c3a-b6ce299931f5)
 ## Lookup
+SVERWEIS ist eine Excel-Funktion, die auf Deutsch „senkrechter Verweis“ bedeutet – im Englischen heißt sie VLOOKUP („vertical lookup“). Sie wird verwendet, um in einer Tabelle einen Wert zu suchen und einen zugehörigen Wert aus einer anderen Spalte zurückzugeben.
 [SVERWEIS (Funktion)](https://support.microsoft.com/de-de/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1)\
 [WVERWEIS-Funktion](https://support.microsoft.com/de-de/office/hlookup-function-a3034eec-b719-4ba3-bb65-e1ad662ed95f)\
 [WAHL (Funktion)](https://support.microsoft.com/de-de/office/choose-function-fc5c184f-cb62-4ec7-a46e-38653b98f5bc)\
