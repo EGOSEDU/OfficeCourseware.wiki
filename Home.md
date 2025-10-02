@@ -1,37 +1,37 @@
 # Office Nachschlagewerk
-# Excel
-## Grundlagen
+## Excel
+### Grundlagen
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Excel-GL-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Excel-GL-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Excel-GL-EN)
-## Vertiefung
+### Vertiefung
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Excel-VT-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Excel-VT-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Excel-VT-EN)
-# Word
-## Grundlagen
+## Word
+### Grundlagen
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Word-GL-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Word-GL-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Word-GL-EN)
-## Vertiefung
+### Vertiefung
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Word-VT-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Word-VT-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Word-VT-EN)
-# Outlook
-## Grundlagen
+## Outlook
+### Grundlagen
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Outlook-GL-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Outlook-GL-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Outlook-GL-EN)
-## Vertiefung
+### Vertiefung
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Outlook-VT-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Outlook-VT-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Outlook-VT-EN)
-# PowerPoint
-## Grundlagen
+## PowerPoint
+### Grundlagen
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/PowerPoint-GL-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/PowerPoint-GL-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/PowerPoint-GL-EN)
-## Vertiefung
+### Vertiefung
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/PowerPoint-VT-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/PowerPoint-VT-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/PowerPoint-VT-EN)
