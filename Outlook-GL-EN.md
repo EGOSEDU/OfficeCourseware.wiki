@@ -11,7 +11,7 @@
 [How to search in Outlook](https://support.microsoft.com/en-us/office/how-to-search-in-outlook-d824d1e9-a255-4c8a-8553-276fb895a8da)\
 [Keyboard shortcuts for Outlook](https://support.microsoft.com/en-us/office/keyboard-shortcuts-for-outlook-3cdeb221-7ae5-4c1d-8c1d-9e63216c1efd)\
 
-# Erstellen und Antworten
+# Create and reply
 [Create an email message in Outlook](https://support.microsoft.com/en-us/office/create-an-email-message-in-outlook-147208af-ca8e-4cdf-b71f-77ba81a54069)\
 [Manage suggested recipients in the To, Cc, and Bcc fields in Outlook](https://support.microsoft.com/en-us/office/manage-suggested-recipients-in-the-to-cc-and-bcc-fields-in-outlook-dbe46e31-c098-4881-8cf7-66b037bce23e)\
 [Show, hide, and view the Bcc (blind carbon copy) field in Outlook for Windows](https://support.microsoft.com/en-us/office/show-hide-and-view-the-bcc-blind-carbon-copy-field-in-outlook-for-windows-04304e27-63a2-4276-8884-5077fba0e229)\
@@ -34,7 +34,7 @@
 [View, hide, or remove shared mailboxes or shared folders in Outlook](https://support.microsoft.com/en-us/office/view-hide-or-remove-shared-mailboxes-or-shared-folders-in-outlook-2bf5b545-1bd4-4d7f-8e66-884f2a294990)\
 [Manage shared mailbox settings in new Outlook](https://support.microsoft.com/en-us/office/manage-shared-mailbox-settings-in-new-outlook-f6929a97-4fc6-4a52-b77d-5e596c6322b4)\
 
-# Mail organisieren
+# Organizing E-Mail
 [Send automatic replies (out of office) from Outlook](https://support.microsoft.com/en-us/office/send-automatic-replies-out-of-office-from-outlook-9742f476-5348-4f9f-997f-5e208513bd67)\
 [Delay or schedule sending email messages in Outlook](https://support.microsoft.com/en-us/office/delay-or-schedule-sending-email-messages-in-outlook-026af69f-c287-490a-a72f-6c65793744ba)\
 [Recall an Outlook email message](https://support.microsoft.com/en-us/office/recall-an-outlook-email-message-35027f88-d655-4554-b4f8-6c0729a723a0)\
@@ -62,12 +62,12 @@
 [Edit or fix a broken rule in Outlook](https://support.microsoft.com/en-us/office/edit-or-fix-a-broken-rule-in-outlook-e1847992-8aa1-4158-8e24-ad043decf1eb)\
 [Use Conditional formatting rules to change incoming messages in Outlook](https://support.microsoft.com/en-us/office/use-conditional-formatting-rules-to-change-incoming-messages-in-outlook-4efbf993-fb00-4f2c-9a3f-78e64e4455ec)\
 
-# Anpassen und Automatisieren
+# Automation and Customizing
 [Create and add an email signature in Outlook](https://support.microsoft.com/en-us/office/create-and-add-an-email-signature-in-outlook-8ee5d4f4-68fd-464a-a1c1-0e1c80bb27f2)\
 [Create and assign color categories in Outlook](https://support.microsoft.com/en-us/office/create-and-assign-color-categories-in-outlook-a1fde97e-15e1-4179-a1a0-8a91ef89b8dc)\
 [Automate common or repetitive tasks with Quick steps in Outlook](https://support.microsoft.com/en-us/office/automate-common-or-repetitive-tasks-with-quick-steps-in-outlook-b184f89f-3738-4562-96de-c0244ea830f2)\
 
-# Ansichten
+# Views
 [Dark Mode in Outlook](https://support.microsoft.com/en-us/office/dark-mode-in-outlook-3e2446e0-9a7b-4189-9af9-57fb94d02ae3)\
 [Change the default font or text color for email messages in Outlook](https://support.microsoft.com/en-us/office/change-the-default-font-or-text-color-for-email-messages-in-outlook-1aabb236-01d4-4faf-b998-a4087da3ceab)\
 [Change the font or font size in the message list](https://support.microsoft.com/en-us/office/change-the-font-or-font-size-in-the-message-list-57bd24a6-1f85-45ac-a657-fba877d3fe00)\
@@ -82,7 +82,7 @@
 [Share an email in Outlook to Teams](https://support.microsoft.com/en-us/office/share-an-email-in-outlook-to-teams-fdbaf822-5d09-41a0-b81e-cf5acec81a37)\
 [Teams status information available in Outlook](https://support.microsoft.com/en-us/office/teams-status-information-available-in-outlook-b1509222-2c5d-4cd4-bff7-508d2b6f410d)\
 
-# Kalender
+# Calendar
 [Introduction to the Outlook Calendar](https://support.microsoft.com/en-us/office/introduction-to-the-outlook-calendar-d94c5203-77c7-48ec-90a5-2e2bc10bd6f8)\
 [Create additional calendars](https://support.microsoft.com/en-us/office/create-additional-calendars-4b5570c4-e95d-4673-b38a-2b8ead5f00ee)\
 [Schedule a meeting or event in Outlook](https://support.microsoft.com/en-us/office/schedule-a-meeting-or-event-in-outlook-5c9877bc-ab91-4a7c-99fb-b0b68d7ea94f)\
@@ -105,14 +105,14 @@
 [Turn on or off week numbers in month view and the Date Navigator for Outlook](https://support.microsoft.com/en-us/office/turn-on-or-off-week-numbers-in-month-view-and-the-date-navigator-for-outlook-194c16b6-c0be-4aad-a84a-2ad00f174e58)\
 [Change the calendar time scale in Outlook](https://support.microsoft.com/en-us/office/change-the-calendar-time-scale-in-outlook-317618c0-1dd3-45ca-94ac-efa1bbf2af5f)\
 
-# Aufgaben und ToDo
+# Tasks and ToDo
 [Use My Day with To Do in Outlook](https://support.microsoft.com/en-us/office/use-my-day-with-to-do-in-outlook-6de6ee52-751b-4405-b389-850572b15306)\
 [Create tasks with To Do in Outlook](https://support.microsoft.com/en-us/office/create-tasks-with-to-do-in-outlook-78aa07e2-cf7e-4eda-9bd1-db1b9d8d49db)\
 [Manage tasks with To Do in Outlook](https://support.microsoft.com/en-us/office/manage-tasks-with-to-do-in-outlook-6e8a991b-ea62-4009-a7f7-62b70a57ec18)\
 [Drag a task to your calendar with To Do in Outlook](https://support.microsoft.com/en-us/office/drag-a-task-to-your-calendar-with-to-do-in-outlook-2146bc92-2d5c-407f-a619-2b2e372b2ca2)\
 [Drag a message to create a task](https://support.microsoft.com/en-us/office/drag-a-message-to-create-a-task-cdc1a3de-4e4c-44f6-8921-77a8cd43e971)\
 
-# Kontakte
+# Contacts
 [Add, find, edit, or delete a contact in Outlook](https://support.microsoft.com/en-us/office/add-find-edit-or-delete-a-contact-in-outlook-e1dc4548-3bd6-4644-aecd-47b5728f7b0d)\
 [Restore or recover a deleted contact in Outlook](https://support.microsoft.com/en-us/office/restore-or-recover-a-deleted-contact-in-outlook-51c83288-6888-4dcd-8c99-4932daabf643)\
 [Create, edit, or delete a contact list (or contact group) in Outlook](https://support.microsoft.com/en-us/office/create-edit-or-delete-a-contact-list-or-contact-group-in-outlook-88ff6c60-0a1d-4b54-8c9d-9e1a71bc3023)\
