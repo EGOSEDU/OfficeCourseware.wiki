@@ -1,4 +1,4 @@
-<img align="right" src="/EGOSEDU/OfficeCourseware/blob/main/excel.svg" width="40">
+<img align="right" src="/EGOSEDU/OfficeCourseware/blob/main/egos.svg" width="40">
 
 # Excel Grundlagen - Deutsch
 <img align="right" src="/EGOSEDU/OfficeCourseware/blob/main/excel.svg" width="40">
