@@ -1,5 +1,6 @@
 <img align="right" src="/EGOSEDU/OfficeCourseware/blob/main/egos.svg" width="150">
 <br/>
+<br/>
 
 <img align="right" src="/EGOSEDU/OfficeCourseware/blob/main/excel.svg" width="40">
 
