@@ -11,7 +11,7 @@ GL [Verwenden von Excel als Rechner](https://support.microsoft.com/de-de/office/
 [Hinzufügen eines Wasserzeichens in Excel](https://support.microsoft.com/de-de/office/add-a-watermark-in-excel-a372182a-d733-484e-825c-18ddf3edf009)\
 [Zusammenführen und Aufheben der Verbindung von Zellen in Excel](https://support.microsoft.com/de-de/office/merge-and-unmerge-cells-in-excel-5cbd15d5-9375-4540-907f-c673a93fcedf)\
 [Einfügen oder Löschen von Zeilen und Spalten](https://support.microsoft.com/de-de/office/insert-or-delete-rows-and-columns-6f40e6e4-85af-45e0-b39d-65dd504a3246)\
-[Gleichzeitiges Bearbeiten von Excel-Arbeitsmappen mit der gemeinsamen Dokumenterstellung](https://support.microsoft.com/de-de/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104)\
+:eight_pointed_black_star: [Gleichzeitiges Bearbeiten von Excel-Arbeitsmappen mit der gemeinsamen Dokumenterstellung](https://support.microsoft.com/de-de/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104)\
 [Verschieben oder Kopieren von Arbeitsblättern oder Arbeitsblattdaten](https://support.microsoft.com/de-de/office/move-or-copy-worksheets-or-worksheet-data-47207967-bbb2-4e95-9b5c-3c174aa69328)\
 [Ein- oder Ausblenden von Zeilen oder Spalten](https://support.microsoft.com/de-de/office/hide-or-show-rows-or-columns-659c2cad-802e-44ee-a614-dde8443579f8)\
 [Auswählen von Zellinhalten in Excel](https://support.microsoft.com/de-de/office/select-cell-contents-in-excel-23f64223-2b6b-453a-8688-248355f10fa9)\
@@ -19,7 +19,7 @@ GL [Verwenden von Excel als Rechner](https://support.microsoft.com/de-de/office/
 [Ändern des Formats einer Zelle](https://support.microsoft.com/de-de/office/change-the-format-of-a-cell-0a45ff85-ee24-4276-94e8-aed6083e8050)\
 [Erstellen und Formatieren von Tabellen](https://support.microsoft.com/de-de/office/create-and-format-tables-e81aa349-b006-4f8a-9806-5af9df0ac664)\
 [Speichern Ihrer Arbeitsmappe auf OneDrive in Excel](https://support.microsoft.com/de-de/office/save-your-workbook-to-onedrive-in-excel-0cf0055d-49f8-464e-9dfa-8f582b32453b)\
-[Kopieren der Zellformatierung](https://support.microsoft.com/de-de/office/copy-cell-formatting-b9fe82ea-c0a0-41de-837b-d2f15dd41ea9)\
+:eight_pointed_black_star: [Kopieren der Zellformatierung](https://support.microsoft.com/de-de/office/copy-cell-formatting-b9fe82ea-c0a0-41de-837b-d2f15dd41ea9)\
 [Schritte zum Erstellen eines Diagramms](https://support.microsoft.com/de-de/office/create-a-chart-from-start-to-finish-0baf399e-dd61-4e18-8a73-b3fd5d5680c2)\
 [Verfügbare Zahlenformate in Excel](https://support.microsoft.com/de-de/office/available-number-formats-in-excel-0afe8f52-97db-41f1-b972-4b46e9f1e8d2)\
 [Anzeigen oder Ausblenden von Nullwerten](https://support.microsoft.com/de-de/office/display-or-hide-zero-values-3ec7a433-46b8-4516-8085-a00e9e476b03)
