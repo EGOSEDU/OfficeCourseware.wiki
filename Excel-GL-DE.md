@@ -6,8 +6,8 @@
 
 # Excel Grundlagen - Deutsch
 ## Getting Started
-GL [Was ist Excel?](https://support.microsoft.com/de-de/office/what-is-excel-94b00f50-5896-479c-b0c5-ff74603b35a3)\
-GL [Verwenden von Excel als Rechner](https://support.microsoft.com/de-de/office/use-excel-as-your-calculator-a1abc057-ed11-443a-a635-68216555ad0a)\
+[Was ist Excel?](https://support.microsoft.com/de-de/office/what-is-excel-94b00f50-5896-479c-b0c5-ff74603b35a3)\
+[Verwenden von Excel als Rechner](https://support.microsoft.com/de-de/office/use-excel-as-your-calculator-a1abc057-ed11-443a-a635-68216555ad0a)\
 [Hinzufügen eines Wasserzeichens in Excel](https://support.microsoft.com/de-de/office/add-a-watermark-in-excel-a372182a-d733-484e-825c-18ddf3edf009)\
 [Zusammenführen und Aufheben der Verbindung von Zellen in Excel](https://support.microsoft.com/de-de/office/merge-and-unmerge-cells-in-excel-5cbd15d5-9375-4540-907f-c673a93fcedf)\
 [Einfügen oder Löschen von Zeilen und Spalten](https://support.microsoft.com/de-de/office/insert-or-delete-rows-and-columns-6f40e6e4-85af-45e0-b39d-65dd504a3246)\
@@ -19,7 +19,7 @@ GL [Verwenden von Excel als Rechner](https://support.microsoft.com/de-de/office/
 [Ändern des Formats einer Zelle](https://support.microsoft.com/de-de/office/change-the-format-of-a-cell-0a45ff85-ee24-4276-94e8-aed6083e8050)\
 [Erstellen und Formatieren von Tabellen](https://support.microsoft.com/de-de/office/create-and-format-tables-e81aa349-b006-4f8a-9806-5af9df0ac664)\
 [Speichern Ihrer Arbeitsmappe auf OneDrive in Excel](https://support.microsoft.com/de-de/office/save-your-workbook-to-onedrive-in-excel-0cf0055d-49f8-464e-9dfa-8f582b32453b)\
-:eight_pointed_black_star: [Kopieren der Zellformatierung](https://support.microsoft.com/de-de/office/copy-cell-formatting-b9fe82ea-c0a0-41de-837b-d2f15dd41ea9)\
+[Kopieren der Zellformatierung](https://support.microsoft.com/de-de/office/copy-cell-formatting-b9fe82ea-c0a0-41de-837b-d2f15dd41ea9) :eight_pointed_black_star:\
 [Schritte zum Erstellen eines Diagramms](https://support.microsoft.com/de-de/office/create-a-chart-from-start-to-finish-0baf399e-dd61-4e18-8a73-b3fd5d5680c2)\
 [Verfügbare Zahlenformate in Excel](https://support.microsoft.com/de-de/office/available-number-formats-in-excel-0afe8f52-97db-41f1-b972-4b46e9f1e8d2)\
 [Anzeigen oder Ausblenden von Nullwerten](https://support.microsoft.com/de-de/office/display-or-hide-zero-values-3ec7a433-46b8-4516-8085-a00e9e476b03)
