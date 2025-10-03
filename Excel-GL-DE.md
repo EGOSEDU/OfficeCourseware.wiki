@@ -11,7 +11,7 @@ GL [Verwenden von Excel als Rechner](https://support.microsoft.com/de-de/office/
 [Hinzufügen eines Wasserzeichens in Excel](https://support.microsoft.com/de-de/office/add-a-watermark-in-excel-a372182a-d733-484e-825c-18ddf3edf009)\
 [Zusammenführen und Aufheben der Verbindung von Zellen in Excel](https://support.microsoft.com/de-de/office/merge-and-unmerge-cells-in-excel-5cbd15d5-9375-4540-907f-c673a93fcedf)\
 [Einfügen oder Löschen von Zeilen und Spalten](https://support.microsoft.com/de-de/office/insert-or-delete-rows-and-columns-6f40e6e4-85af-45e0-b39d-65dd504a3246)\
-:eight_pointed_black_star: [Gleichzeitiges Bearbeiten von Excel-Arbeitsmappen mit der gemeinsamen Dokumenterstellung](https://support.microsoft.com/de-de/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104)\
+[Gleichzeitiges Bearbeiten von Excel-Arbeitsmappen mit der gemeinsamen Dokumenterstellung](https://support.microsoft.com/de-de/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104) :eight_pointed_black_star:\
 [Verschieben oder Kopieren von Arbeitsblättern oder Arbeitsblattdaten](https://support.microsoft.com/de-de/office/move-or-copy-worksheets-or-worksheet-data-47207967-bbb2-4e95-9b5c-3c174aa69328)\
 [Ein- oder Ausblenden von Zeilen oder Spalten](https://support.microsoft.com/de-de/office/hide-or-show-rows-or-columns-659c2cad-802e-44ee-a614-dde8443579f8)\
 [Auswählen von Zellinhalten in Excel](https://support.microsoft.com/de-de/office/select-cell-contents-in-excel-23f64223-2b6b-453a-8688-248355f10fa9)\
