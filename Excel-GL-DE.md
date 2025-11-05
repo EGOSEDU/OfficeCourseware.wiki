@@ -4,7 +4,7 @@
 
 <img align="right" src="/EGOSEDU/OfficeCourseware/blob/main/excel.svg" width="40">
 
-# Excel Grundlagen - Deutsch
+# Excel - Deutsch
 ## Getting Started
 [Was ist Excel?](https://support.microsoft.com/de-de/office/what-is-excel-94b00f50-5896-479c-b0c5-ff74603b35a3)\
 [Verwenden von Excel als Rechner](https://support.microsoft.com/de-de/office/use-excel-as-your-calculator-a1abc057-ed11-443a-a635-68216555ad0a)\
