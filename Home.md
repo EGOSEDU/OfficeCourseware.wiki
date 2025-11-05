@@ -40,3 +40,10 @@
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Project-GL-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Project-GL-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Project-GL-EN)
+
+## Office
+<img src="/EGOSEDU/OfficeCourseware/blob/main/office.svg" width="50" align="right">
+
+[Deutsch](/EGOSEDU/OfficeCourseware/wiki/Office-DE)
+[Italiano](/EGOSEDU/OfficeCourseware/wiki/Office-IT)
+[English](/EGOSEDU/OfficeCourseware/wiki/Office-EN)
