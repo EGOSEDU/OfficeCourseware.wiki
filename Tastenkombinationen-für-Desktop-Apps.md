@@ -19,5 +19,16 @@
 # Access
 [Tastenkombinationen in Access](https://support.microsoft.com/de-de/office/tastenkombinationen-f%C3%BCr-access-70a673e4-4f7b-4300-b8e5-3320fa6606e2)
 
+# OneNote
+[Tastenkombinationen in OneNote](https://support.microsoft.com/de-de/office/tastenkombinationen-in-onenote-44b8b3f4-c274-4bcc-a089-e80fdcc87950#PickTab=Windows&picktab=windows)
+
+# Project
+[Tastenkombinationen in Project für Windows](https://support.microsoft.com/de-de/office/tastenkombinationen-f%C3%BCr-project-7a4dc22b-ceb8-4a97-ac6f-6f9eaf36414a#PickTab=Desktop&picktab=windows)
+
+# OneDrive
+[Tastenkombinationen in OneDrive für Windows](https://support.microsoft.com/de-de/office/tastenkombinationen-f%C3%BCr-onedrive-f%C3%BCr-arbeit-oder-schule-1a7d5346-79b6-435f-90b3-e34fd6fdfea4#PickTab=Windows&picktab=windows)
+
+# Visio
+[Tastenkombinationen in Visio Desktop](https://support.microsoft.com/de-de/office/tastenkombinationen-f%C3%BCr-visio-ee952f31-7e3e-4564-8116-f3ecbb733cc1#OfficeVersion=Newer_versions&officeversion=desktop)
 # Teams
 [Tastenkombinationen in Teams](https://support.microsoft.com/de-de/office/tastenkombinationen-f%C3%BCr-microsoft-teams-2e8e2a70-e8d8-4a19-949b-4c36dd5292d2)
