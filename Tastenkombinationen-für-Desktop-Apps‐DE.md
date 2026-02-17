@@ -15,7 +15,7 @@
 # Excel
 [Tastenkombinationen in Excel für Windows](https://support.microsoft.com/de-de/office/tastenkombinationen-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f)
 
-<img src="/EGOSEDU/OfficeCourseware/blob/main/powerpnt.svg" width="50" align="right">
+<img src="/EGOSEDU/OfficeCourseware/blob/main/powerpoint.svg" width="50" align="right">
 
 # PowerPoint
 [Tastenkombinationen in PowerPoint für Windows: Präsentationen bearbeiten](https://support.microsoft.com/de-de/office/verwenden-von-tastenkombinationen-zum-erstellen-von-powerpoint-pr%C3%A4sentationen-ebb3d20e-dcd4-444f-a38e-bb5c5ed180f4#PickTab=Windows&picktab=windows)
