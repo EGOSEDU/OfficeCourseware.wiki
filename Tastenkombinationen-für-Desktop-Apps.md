@@ -1,7 +1,9 @@
+<img width="2447" height="1439" alt="keyboard-shortcuts-windows-office" src="https://github.com/user-attachments/assets/26ad528a-9935-4c81-9ae7-7c013500c907" />
+
 # Windows, Explorer, Copilot und Edge Browser
 [Windows, Datei-Explorer und Copilot](https://support.microsoft.com/de-de/windows/tastenkombinationen-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec)
 
-[Edge](https://support.microsoft.com/de-de/microsoft-edge/tastenkombinationen-in-microsoft-edge-50d3edab-30d9-c7e4-21ce-37fe2713cfad)
+[Edge Browser](https://support.microsoft.com/de-de/microsoft-edge/tastenkombinationen-in-microsoft-edge-50d3edab-30d9-c7e4-21ce-37fe2713cfad)
 
 # Word
 [Tastenkombinationen in Word für Windows](https://support.microsoft.com/de-de/office/tastenkombinationen-in-word-95ef89dd-7142-4b50-afb2-f762f663ceb2)
