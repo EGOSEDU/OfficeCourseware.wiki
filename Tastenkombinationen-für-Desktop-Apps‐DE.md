@@ -47,7 +47,7 @@
 # Visio
 [Tastenkombinationen in Visio Desktop](https://support.microsoft.com/de-de/office/tastenkombinationen-f%C3%BCr-visio-ee952f31-7e3e-4564-8116-f3ecbb733cc1#OfficeVersion=Newer_versions&officeversion=desktop)
 
-<img src="/EGOSEDU/OfficeCourseware/blob/main/teams.svg" width="50" align="right">
+<img src="/EGOSEDU/OfficeCourseware/blob/main/m365-teams.svg" width="50" align="right">
 
 # Teams
 [Tastenkombinationen in Teams](https://support.microsoft.com/de-de/office/tastenkombinationen-f%C3%BCr-microsoft-teams-2e8e2a70-e8d8-4a19-949b-4c36dd5292d2)
