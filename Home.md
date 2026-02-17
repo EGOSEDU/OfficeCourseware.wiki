@@ -47,3 +47,6 @@
 [Deutsch](/EGOSEDU/OfficeCourseware/wiki/Office-DE)
 [Italiano](/EGOSEDU/OfficeCourseware/wiki/Office-IT)
 [English](/EGOSEDU/OfficeCourseware/wiki/Office-EN)
+
+## Tipps und Tricks
+[Tastenkombinationen in den Desktop-Apps]()
