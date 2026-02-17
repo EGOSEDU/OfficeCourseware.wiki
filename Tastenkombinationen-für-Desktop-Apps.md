@@ -11,6 +11,8 @@
 
 # PowerPoint
 [Tastenkombinationen in PowerPOint für Windows: Präsentationen bearbeiten](https://support.microsoft.com/de-de/office/verwenden-von-tastenkombinationen-zum-erstellen-von-powerpoint-pr%C3%A4sentationen-ebb3d20e-dcd4-444f-a38e-bb5c5ed180f4#PickTab=Windows&picktab=windows)
+
 [Tastenkombinationen in PowerPOint für Windows: Präsentationen vorführen](https://support.microsoft.com/de-de/office/verwenden-von-tastenkombinationen-zum-vorf%C3%BChren-von-powerpoint-pr%C3%A4sentationen-1524ffce-bd2a-45f4-9a7f-f18b992b93a0#PickTab=Windows&picktab=windows)
 
 # Teams
+[Tastenkombinationen in Teams](https://support.microsoft.com/de-de/office/tastenkombinationen-f%C3%BCr-microsoft-teams-2e8e2a70-e8d8-4a19-949b-4c36dd5292d2)
