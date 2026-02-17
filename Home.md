@@ -49,4 +49,4 @@
 [English](/EGOSEDU/OfficeCourseware/wiki/Office-EN)
 
 ## Tipps und Tricks
-[Tastenkombinationen in den Desktop-Apps (DE)](/EGOSEDU/OfficeCourseware/wiki/Tastenkombinationen-für-Desktop-Apps-DE)
+[Tastenkombinationen in den Desktop-Apps (DE)](/EGOSEDU/OfficeCourseware/wiki/Tastenkombinationen-für-Desktop-Apps‐DE)
