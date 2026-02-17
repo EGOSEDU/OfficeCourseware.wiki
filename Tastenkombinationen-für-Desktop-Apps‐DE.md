@@ -1,5 +1,7 @@
 <img alt="keyboard-shortcuts-windows-office" src="https://github.com/user-attachments/assets/e3b718ac-5b27-41ca-8f72-6f9c18cc8360" />
 
+<img src="/EGOSEDU/OfficeCourseware/blob/main/copilot.svg" width="50" align="right">
+
 # Windows, Explorer, Copilot und Edge Browser
 [Windows, Datei-Explorer und Copilot](https://support.microsoft.com/de-de/windows/tastenkombinationen-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec)
 
@@ -37,7 +39,7 @@
 # Project
 [Tastenkombinationen in Project für Windows](https://support.microsoft.com/de-de/office/tastenkombinationen-f%C3%BCr-project-7a4dc22b-ceb8-4a97-ac6f-6f9eaf36414a#PickTab=Desktop&picktab=windows)
 
-<img src="/EGOSEDU/OfficeCourseware/blob/main/onedrive.svg" width="50" align="right">
+<img src="/EGOSEDU/OfficeCourseware/blob/main/m365-sharepoint.svg" width="50" align="right">
 
 # OneDrive
 [Tastenkombinationen in OneDrive für Windows](https://support.microsoft.com/de-de/office/tastenkombinationen-f%C3%BCr-onedrive-f%C3%BCr-arbeit-oder-schule-1a7d5346-79b6-435f-90b3-e34fd6fdfea4#PickTab=Windows&picktab=windows)
