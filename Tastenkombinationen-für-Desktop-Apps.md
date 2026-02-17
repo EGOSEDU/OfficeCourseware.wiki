@@ -1,4 +1,4 @@
-<img alt="keyboard-shortcuts-windows-office" src="https://github.com/user-attachments/assets/26ad528a-9935-4c81-9ae7-7c013500c907" />
+<img alt="keyboard-shortcuts-windows-office" src="https://github.com/user-attachments/assets/e3b718ac-5b27-41ca-8f72-6f9c18cc8360" />
 
 # Windows, Explorer, Copilot und Edge Browser
 [Windows, Datei-Explorer und Copilot](https://support.microsoft.com/de-de/windows/tastenkombinationen-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec)
