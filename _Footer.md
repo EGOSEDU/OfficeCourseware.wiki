@@ -1,1 +1,1 @@
-&copy; 2025 EGOS! The Education Company
+&copy; 1993-2026 EGOS! The Education Company.
